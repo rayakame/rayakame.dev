@@ -32,14 +32,14 @@ const contacts: Contact[] = [
   { label: 'Mail', handle: 'mail@rayakame.dev', href: 'mailto:mail@rayakame.dev', footer: true },
   {
     label: 'Discord',
-    handle: 'ray_akame',
-    href: 'https://discord.com/users/1190760564000030741',
+    handle: 'discord.rayakame.dev',
+    href: 'https://discord.rayakame.dev/',
     footer: true,
   },
   {
-    label: 'Discord Server',
-    handle: 'discord.rayakame.dev',
-    href: 'https://discord.rayakame.dev/',
+    label: 'Discord Profile',
+    handle: 'ray_akame',
+    href: 'https://discord.com/users/1190760564000030741',
     footer: false,
   },
   {
