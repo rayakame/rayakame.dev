@@ -37,6 +37,12 @@ const contacts: Contact[] = [
     footer: true,
   },
   {
+    label: 'Discord Server',
+    handle: 'discord.rayakame.dev',
+    href: 'https://discord.rayakame.dev/',
+    footer: false,
+  },
+  {
     label: 'SimpleX',
     handle: 'Invite link',
     href: 'https://smp12.simplex.im/a#ZzvNKIEsL9a52fwn1llK_t2Uc_YRb1qHqYyaf1W-aEw',
